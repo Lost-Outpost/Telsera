@@ -40,13 +40,13 @@
 
 # Introduction
 
-Telsera is a **not-safe-for-work (NSFW)** modlist designed for **Skyrim Special Edition** with the **Anniversary Edition upgrade**. The legal age restriction may differ depending on your country of residence. Where I reside, adult actions are prohibited to those **at LEAST 18 years of age**. Please use discretion while playing, as there is nudity, graphic visuals, and sexual acts present within the pack. **YOU HAVE BEEN WARNED!**
+Telsera is a **not-safe-for-work (NSFW)** modlist designed for **Skyrim Special Edition** with the **paid Anniversary Edition upgrade**. The legal age restriction may differ depending on your country of residence. Where I personally reside, adult actions are prohibited to those **at LEAST 18 years of age**. Please use discretion while playing, as there is nudity, graphic visuals, and sexual acts present within the pack. **YOU HAVE BEEN WARNED!**
 
 The vision behind Telsera is primarily focused on performance-friendly visuals while retaining a consistent, stable, and engaging environment, as well as gameplay and mature narratives that don't stray too far from the game itself. Contents from the AE upgrade have been reintegrated, repurposed, or rebalanced depending on the creation. More information surrounding these changes can be found below.
 
 ## List Contents
 
-You can view the individual contents of the modlist [here via Load Order Library](https://loadorderlibrary.com/lists/telsera-a-nsfw-wabbajack-list-for-ae). As for a summary of various features, check out the [Gameplay Changes](GAMEPLAY.md) page. The installation size for this pack is about **116 GB**, while the downloads size is **75 GB**. 
+You can view the individual contents of the modlist [here via Load Order Library](https://loadorderlibrary.com/lists/telsera-a-nsfw-wabbajack-list-for-ae). As for a summary of various features, check out the [Gameplay Changes](GAMEPLAY.md) page. The installation size for this pack is about **130 GB**, while the downloads size is **90 GB**. 
 
 ## Computer Specs
 
@@ -71,7 +71,7 @@ Throughout the months of early beta testing, these were my specs:
 
 ## Community
 
-Support is offered in [The Lost Outpost](https://discord.gg/WF66mMu) server and in the [Issues](https://github.com/Lost-Outpost/telsera/issues) section of the Telsera GitHub.
+Support is offered in [The Lost Outpost](https://discord.gg/WF66mMu) server. PLEASE BE AWARE I respond more quickly via the Discord compared to GitHub's Issues tab.
 
 ## Skyrim: Anniversary Edition (AE)
 
@@ -79,7 +79,7 @@ Support is offered in [The Lost Outpost](https://discord.gg/WF66mMu) server and 
 You must download _**ALL**_ the Creation Club content before installing Telsera. This can be done by going launching Skyrim SE via Steam, going to the main menu screen, and selecting Download All when automatically prompted. If you do not see a prompt box, try verifying your local files via Steam, then try the same steps again.
 
 **Make sure your game is fully up to date in Steam.** 
-The version number should say _**1.6.1170**_. You can check to see if your version is the most up to date by locating SkyrimSE.exe via your Steam folder (ie. C:\Steam\steamapps\common\Skyrim Special Edition), right-clicking the .exe file, select Properties, swap from General to the Details tab in the small pop-up window, and the number will be listed under File Version. An example image can be found below. Everything will be automatically patched by Wabbajack, however, it requires the latest game files.
+The version number should say _**1.7.104.0**_. You can check to see if your version is the most up to date by locating SkyrimSE.exe via your Steam folder (ie. C:\Steam\steamapps\common\Skyrim Special Edition), right-clicking the .exe file, select Properties, swap from General to the Details tab in the small pop-up window, and the number will be listed under File Version. An example image can be found below. Everything will be automatically patched by Wabbajack, however, it requires the latest game files.
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -96,7 +96,7 @@ Installation is handled through [Wabbajack](https://www.wabbajack.org/#/) with a
 
 ## Pre-Install
 
-These steps are only needed if you aare installing Telsera for the first time. If you are updating, feel free to jump straight to [Updating](#updating).
+These steps are only needed if you are installing Telsera for the first time. If you are updating, feel free to jump straight to [Updating](#updating).
 
 ### Installing Microsoft Visual C++ Redistributable Package
 
@@ -160,7 +160,7 @@ To find the Telsera via Wabbajack's UI, open Wabbajack.exe, and on the left side
   
 </details>
 
-Along the left side, **be sure to tick the boxes Non-features AND NSFW**. If you don't, you won't find Telsera!
+Along the left side, **be sure to tick the boxes Non-featured AND NSFW**.
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -178,7 +178,7 @@ Once you find the thumbnail titled "Telsera" (can also search for it directly in
   
 </details>
 
-The full download and installation process can take **a while** depending on your system specs. Go outside for a walk, head to bed for some sleep, or sit back with some popcorn while you wait! If you run into any error messages, you may need to run the installer a few times over to get past it. If you're still having trouble, drop us a line in the Lost Outpost Discord server, and we'll try to help. <3
+The full download and installation process can take **a while** depending on your system specs. Go outside for a walk, head to bed for some sleep, or sit back with some popcorn while you wait! If you run into any error messages, please reach out to in Lost Outpost Discord server where we'll try to help. <3
 
 ## Using MO2
 
