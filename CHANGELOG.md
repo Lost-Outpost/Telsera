@@ -23,7 +23,7 @@
 
 ## Will a save from version X be safe with version Y?
 
-All modlists in the Animonculory use semantic versioning which translates to the following:
+Telsera uses versioning which follows the template below:
 
 - 2.0.0.x are save game safe
 
