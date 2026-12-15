@@ -192,7 +192,7 @@ Then you're ready to begin the journey!
 
 ### Difficulty and Survival Mode
 
-Interested in changing the difficulty? Want to turn off Survival Mode? The spoiler below contains steps on how to adjust these settings to your liking.
+Interested in changing the difficulty? Want to turn on Survival Mode? The spoiler below contains steps on how to adjust these settings to your liking.
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
