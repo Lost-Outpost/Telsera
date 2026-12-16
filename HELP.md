@@ -202,7 +202,7 @@ In-game, pause, and head to the MCM for Simple Follower Extension AE. If you hav
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
-Did you press the Unlock button via MO2's interface after you launched Telsera? If so, simply exit out of the game, then relaunch. Next time you relaunch, **DO NOT PRESS THE UNLOCK BUTTON**! That completely borks the game! If you did NOT press the button, you may need to re-run the Wabbajack installer once again. Sometimes the installation process can go haywire.If you're STILL having issues, please reach out on Lost Outpost, Nexus, or the Issues tab here, and we'll see what we can do.
+Did you press the Unlock button via MO2's interface after you launched Telsera? If so, simply exit out of the game, then relaunch. Next time you relaunch, **DO NOT PRESS THE UNLOCK BUTTON**! That completely borks the game! If you did NOT press the button, you may need to re-run the Wabbajack installer once again. Sometimes the installation process can go haywire. If you're STILL having issues, please reach out on Lost Outpost, Nexus, or the Issues tab here, and we'll see what we can do.
 
 </details>
 
