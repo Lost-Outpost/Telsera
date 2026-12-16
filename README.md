@@ -1,9 +1,9 @@
-<img src="https://i.imgur.com/kW90Y5Y.png" target="_blank">
+<img src="https://github.com/Lost-Outpost/Telsera/blob/223806e97bf5459cbc96ae7b737635ee62c796a0/images/TELSERA%20NEW.webp" target="_blank">
 
 ---
 
 <p align="center">
-  <a href="https://www.nexusmods.com/skyrimspecialedition/mods/149944">Nexus Page</a> ·
+  <a href="https://www.nexusmods.com/skyrimspecialedition/mods/192134">Nexus Page</a> ·
   <a href="README.md">Installation</a> ·
   <a href="PAGEFILE.md">Pagefile</a> ·
   <a href="GAMEPLAY.md">Gameplay Guide</a> ·
@@ -42,7 +42,7 @@
 
 Telsera is a **not-safe-for-work (NSFW)** modlist designed for **Skyrim Special Edition** with the **paid Anniversary Edition upgrade**. The legal age restriction may differ depending on your country of residence. Where I personally reside, adult actions are prohibited to those **at LEAST 18 years of age**. Please use discretion while playing, as there is nudity, graphic visuals, and sexual acts present within the pack. **YOU HAVE BEEN WARNED!**
 
-The vision behind Telsera is primarily focused on performance-friendly visuals while retaining a consistent, stable, and engaging environment, as well as gameplay and mature narratives that don't stray too far from the game itself. Contents from the AE upgrade have been reintegrated, repurposed, or rebalanced depending on the creation. More information surrounding these changes can be found below.
+The vision behind Telsera is primarily focused on performance-friendly visuals while retaining a consistent, stable, and engaging environment, as well as gameplay and mature narratives that don't stray too far from the game itself. You will not find skimpy armors or NPC x NPC adult scenes in this pack, as incorporating mature content in a non-intrusive manner was my top priority. It's available for when you want said content, but it's not in your face, all over the place!
 
 ## List Contents
 
@@ -244,11 +244,10 @@ If you find an issue, please provide details in the [Telsera Github](https://git
 
 ## Credits
 
-[Arcanaeum - A Lightweight Modlist](https://www.nexusmods.com/skyrimspecialedition/mods/125198) --- by Guitarninja2
-Used as a baseline to build Telsera from.
-
 [Wabbajack](https://www.wabbajack.org/) --- by Halgari and the Wabbajack Development Team
-Core functionality.
+Core tools, guidance, and troubleshooting advice.
+
+[Guitarninja2](https://www.nexusmods.com/profile/Guitarninja2/mods?gameId=1704) --- For allowing me to use specific mod configs and the Github README template. You've been a great teacher! 
 
 Lost Outpost Discord Server [https://discord.gg/WF66mMu](https://discord.gg/WF66mMu) --- by GreatPadinski
 Host Discord for troubleshooting, development updates, etc.
