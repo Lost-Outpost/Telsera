@@ -22,7 +22,7 @@ If you need assistance, please hop on the Discord support forum channel, as supp
 
 ### Wabbajack Installation Issues
 
-I'm unable to download files titled, **"Curios"** when running Wabbajack. What should I do?
+**I'm unable to download files titled, "Curios" when running Wabbajack. What should I do?**
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -39,7 +39,7 @@ This error means you have the incorrect version of the Skyrim Creation, Rare Cur
 
 </details>
 
-I'm unable to download a file titled, **"Skyrim_Default.ini"** when running Wabbajack. What should I do?
+**I'm unable to download a file titled, "Skyrim_Default.ini" when running Wabbajack. What should I do?**
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -52,7 +52,7 @@ This error refers to an incorrect language setup your installation of Skyrim SE 
 
 </details>
 
-I have Nexus Premium, but Wabbajack is still asking me to manually download the mods one by one. Why is this happening?
+**I have Nexus Premium, but Wabbajack is still asking me to manually download the mods one by one. Why is this happening?**
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -68,7 +68,7 @@ This is an indicator that the connection between your Nexus account and Wabbajac
 
 </details>
 
-I am unable to download a mod titled "xyz" because it under moderation review. Can I bypass this error? What can I do?
+**I am unable to download a mod titled "xyz" because it under moderation review. Can I bypass this error? What can I do?**
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -79,7 +79,7 @@ Sometimes, permission issues will arise between Nexus Staff and Nexus Mod Makers
 
 ### Rule 11 aka List Modification Wonderings
 
-Can I add, remove, or update xyz mods after I finish installing the list? Wait, what IS Rule 11? Why is it so important?
+**Can I add, remove, or update xyz mods after I finish installing the list? Wait, what IS Rule 11, and why is it so important?**
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -92,19 +92,83 @@ That's the thing with premade modlists, there isn't really any flexibility unles
 
 </details>
 
-###
+### User Interface (UI) Issues
 
-### Why are NPCs missing their bodies? Missing textures? Chaos??
+**My entire UI has disappeared! I can't see my crosshair, my status bars, etc. please help!**
 
-Did you press the Unlock button via MO2's interface after you launched Telsera? If so, simply exit out of the game, then relaunch. Next time you relaunch, **DO NOT PRESS THE UNLOCK BUTTON**! That completely borks the game! If you didn't press the button, you may need to re-run the Wabbajack installer once again in case the installation process was borked. If you're STILL having issues, please reach out on LostOutpost, Nexus, or the Issues tab here, and we'll see what we can do.
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
 
-### Can I play the vanilla opening intro scene in this pack?
+The [Configuration](https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#Hotkeys) section of the README mentions this, but worry not! You may have pressed the <kbd>\\</kbd> key. Press the button again to make the UI visible.
 
-Yes! Telsera uses <a href="https://www.nexusmods.com/skyrimspecialedition/mods/63953">Optional Quick Start</a> as it's alternative start mod. You have the choice between going through the vanilla intro, or skipping it entirely by starting off near the cave's exit area. You will receive a prompt on if you'd like to escape with Hadvar or Ralof. JUST BEWARE the vanilla intro may be buggy! In my testing it worked fine, but this is Skyrim after all!
+</details>
 
-### What difficulty is recommended to play Telsera at?
+**My Field of View (FOV) is super zoomed in after ending an OStim scene. How do I fix it?**
 
-That's completely up to you! **The default is set to Adept**, however, it boils down to your own preference in the end. Steps on how to adjust the difficulty can be found in the <a href="https://github.com/Lost-Outpost/Telsera/blob/main/GAMEPLAY.md#difficulty-and-survival-mode">Gameplay Guide</a> section of the readme!
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+Open the console via <kbd>'</kbd>. Type the following: <kbd>fov 90</kbd> and you will be set! Press <kbd>'</kbd> again to close the console.
+
+</details>
+
+**How can I change my FOV?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+Open the console via <kbd>'</kbd>. Type the following: <kbd>fov ##</kbd>. It will not carry over, meaning everytime you exit and reopen Skyrim, it'll reset back to 90. If there's a mod out there that permanently changes it while carrying over each game launch, please let me know. I've struggled to find something that doesn't conflict with Alternative Improved Conversation Camera and SmoothCam. Changing your FOV can really make or break the experience!
+
+</details>
+
+### Gameplay Mechanics
+
+**Can I play the vanilla opening intro scene in this pack?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+  
+Yes! Telsera uses <a href="https://www.nexusmods.com/skyrimspecialedition/mods/63953">Optional Quick Start</a> as it's alternative start mod. You have the choice between going through the vanilla intro, or skipping it entirely by starting off near the cave's exit area. JUST BEWARE the vanilla intro may be buggy! If you have repeated issues with the vanilla intro (ie. cart ride not progressing properly), then I ask if you start another new game, but SKIP the intro. Sometimes it's for the best.
+
+</details>
+
+**What difficulty is recommended to play Telsera at?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+  
+That's completely up to you! The default is set to Adept, however, it boils down to your own preference in the end. Steps on how to adjust the difficulty can be found in the <a href="https://github.com/Lost-Outpost/Telsera/blob/main/GAMEPLAY.md#difficulty-and-survival-mode">Gameplay Guide</a> section of the README!
+
+</details>
+
+**Why is my stamina depleting as I'm sneaking? Is this a bug?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+  
+Nope! That's an intended feature of <a href="https://www.nexusmods.com/skyrimspecialedition/mods/34549">Blade and Blunt - A Combat Overhaul</a>. I will not provide support for disabling this feature. Sorry in advance!
+
+</details>
+
+### Graphical Errors
+
+**Why are NPCs missing their bodies? Missing textures? Bald? Chaos??**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+Did you press the Unlock button via MO2's interface after you launched Telsera? If so, simply exit out of the game, then relaunch. Next time you relaunch, **DO NOT PRESS THE UNLOCK BUTTON**! That completely borks the game! If you did NOT press the button, you may need to re-run the Wabbajack installer once again. Sometimes the installation process can go haywire.If you're STILL having issues, please reach out on Lost Outpost, Nexus, or the Issues tab here, and we'll see what we can do.
+
+</details>
+
+**I found an objects that REALLY doesn't look quite right! How can I help?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+On one hand, Skyrim is over 15 years old now... but on the other, some things are added by mods that CAN be fixed! If you notice something completely funky spunky, such as a giant tree blocking a doorway, a floating torch in the middle of the wilderness, etc. please be sure to open the console via <kbd>`</kbd> move your cursor over the object in question, left-click, then hit the PrintScreen button TWICE on your keyboard. If you don't want to use the console because immersion... if you could open your map of your character's location, then that would be great. Make a thread in the #Support forum in Lost Outpost, and I'll try to take a look-see when I have the time. 
+
+</details>
 
 ### What are the controls for OStim in Telsera?
 
