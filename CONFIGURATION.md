@@ -45,6 +45,8 @@
 
 - <kbd>Middle Mouse Wheel</kbd> - Switches targets in [True Directional Movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614).
 
+- <kbd>F1</kbd> - Opens up additional mod customization menus.
+
 - <kbd>\</kbd> - Toggles entire HUD visibility.
 
 - <kbd>K</kbd> - Opens up The New Gentlemen's genital selector. Please see [here later in the Gameplay Guide]() for more information.
@@ -70,8 +72,6 @@ Here are the primary notes:
 <kbd>Numpad7</kbd> - Accepts a selection choice, or "Yes" to a navigation pane (ie. Yes to move to the next animation set).
 
 <kbd>NumpadPeriod</kbd> - Ends a scene. If you're outdoors, the grass may take a moment to reload.
-
-<kbd>Numpad/</kbd> or <kbd>MouseScrollWheel</kbd> - Swaps player perspective from 3rdPerson to 1stPerson (or vice-versa).
 
 Want to change the default keybind setup for OStim? Images on how to do so are provided under the spoiler.
 
