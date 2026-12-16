@@ -1,9 +1,9 @@
-<img src="https://i.imgur.com/kW90Y5Y.png" target="_blank">
+<img src="https://github.com/Lost-Outpost/Telsera/blob/4ca343c4d01b8db7959029a5a267e667c10a945e/images/TELSERA%20NEW.webp" target="_blank">
 
 ---
 
 <p align="center">
-  <a href="https://www.nexusmods.com/skyrimspecialedition/mods/149944">Nexus Page</a> ·
+  <a href="https://www.nexusmods.com/skyrimspecialedition/mods/192134">Nexus Page</a> ·
   <a href="README.md">Installation</a> ·
   <a href="PAGEFILE.md">Pagefile Setup</a> ·
   <a href="GAMEPLAY.md">Gameplay Guide</a> ·
@@ -18,9 +18,8 @@
 
 - [Hotkeys](#Hotkeys)
 - [OStim SA Hotkeys](#OStim-SA-Hotkeys)
-- [ENB Settings](#ENB-Settings)
+- [Bottled Shaders Settings](#Bottled-Shaders-Settings)
 - [Smaller OStim Navigation Menu](#Smaller-OStim-Navigation-Menu)
-- [OStim in 1stPerson](#ostim-in-1stperson)
 - [High Poly Head Setup](#High-Poly-Head-Setup)
 - [Character Presets](#Character-Presets)
 
@@ -46,13 +45,13 @@
 
 - <kbd>Middle Mouse Wheel</kbd> - Switches targets in [True Directional Movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614).
 
-- <kbd>X</kbd> - Toggles compass visibility.
-
-- <kbd>\\</kbd> - Toggles entire HUD visibility.
+- <kbd>\</kbd> - Toggles entire HUD visibility.
 
 - <kbd>K</kbd> - Opens up The New Gentlemen's genital selector. Please see [here later in the Gameplay Guide]() for more information.
 
 - <kbd>]</kbd> - Allows the user to change the weather on command from a menu selection.
+
+- <kbd>B</kbd> - Pushes whichever NPC is within your crosshair out of the way.
 
 ## OStim SA Hotkeys
 
@@ -91,19 +90,13 @@ The keybinds in the images above are different than OStim SA's default setup, ju
 
 </details>
 
-## ENB Settings
+## Bottled Shaders Settings
 
-If you'd like to make adjustments to the ENB included in Telsera, the keybinds are the following:
+If you'd like to make adjustments to the shader system Telsera uses, the keybinds are the following:
 
-<kbd>F11</kbd> - Opens up the ENB menu (press again to close). 
- 
-NOTE - It's recommended to ALSO PRESS  <kbd>'</kbd> to bring up Skyrim's console as well, so then while you configure your settings in the main menu, your character isn't punching the air everytime you click.
+<kbd>End</kbd> - Opens up the menu for Bottled Shaders (press again to close). 
 
-<kbd>;</kbd> - Enables the depth-of-field effect. 
-
-<kbd>F7</kbd> - Enables the FPS overlay effect. 
-
-<kbd>Home</kbd> - Disables the ENB. 
+<kbd>Shift + Enter</kbd> - Opens up the menu for Bottled Shaders' Effects 11. 
 
 ## Smaller OStim Navigation Menu
 
@@ -128,32 +121,20 @@ Now we're going to navigate to the paste location. Head to the following: C:\Use
 
 </details>
 
-## OStim in 1stPerson
-
-Telsera uses [Improved Camera](https://www.nexusmods.com/skyrimspecialedition/mods/93962), which allows for various 3rdPerson actions to be performed from the 1stPerson perspective. As mentioned earlier in the guide, 1stPerson can be accessed via <kbd>Numpad/</kbd> or <kbd>MouseScrollWheel</kbd> during OStim scenes. 
-
-Under the Optional Mods category in Telsera's instance of MO2, there's a file titled **"Improved Camera Config - FOV 90 for 1stPerson OStim Scenes (SEE README)"** that is turned OFF by default. This file basically locks the field-of-view at 90 while you play, so you're able to experience intimacy scenes in 1stPerson with better viewing pleasure. The downside to this is that it'll be LOCKED at 90, so if you go to manually change your field-of-view via the console or whatnot after you end a scene, it'll snap back to 90 until you set the file back to disabled.
-
-If you plan on experimenting with OStim scenes in 1stPerson, or don't mind the restriction lock, feel free to enable the optional config file at any time. If you change your mind later on, it'll be safe to disable mid-playthrough. Flexibility is key!
-
 ## High Poly Head Setup
 
-As of version 2.0.0, Telsera now contains the mod, High Poly Head. It will **not be automatically applied** to your character, as there's **a slider you need to move during character creation, first!** The steps to do so can be found in the spoiler below.
+Telsera contains the mod, High Poly Head. It will **not be automatically applied** to your character, as there's **a slider you need to move during character creation, first!** The steps to do so can be found in the spoiler below.
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
 Once you go into Racemenu during character creation, you'll notice a search bar up at the top left-ish side. Type, "**facepart**" without quotations, and a single slider should appear. 
 
-- insert image here WIP -
+![telsera-hph-apply](https://i.imgur.com/UUpVfn4.png)
 
-Using your cursor, drag the slider to the **right**, and boom, your character will now have a High Poly Head! To exit the search functionality, clear the searchbar via backspace once you've selected the box with the facepart text.
+Using your cursor, drag the slider to the right so the number is on **3**, and boom, your character will now have a High Poly Head! To exit the search functionality, clear the searchbar via backspace once you've selected the box with the facepart text.
 
-- insert image here WIP -
-
-</details>
-
-**BONUS** - There are several mods titled, "For HPH - Unplayable Facial Parts - xyz" under the Optional mods separator. Tick those boxes to enable them before you go in-game **if you are going to High Poly Head on your player character**. They are handy, ease of creation mods that will remove the various excess low poly vanilla headparts, such as brows and scars, from being visible in Racemenu. You will **still need to move the facepart slider over** to enable High Poly Head! I'm hoping in the future I can automate the process, but in the meantime, here we are...
+![telsera-hph-applyy](https://i.imgur.com/7oUFGjF.png)
 
 </details>
 
@@ -170,7 +151,7 @@ The presets mod is here:
 
 You can select this mod, right-click it, and then select "Open in Explorer" to see the presets directory, which will be at this location:
 
-Example: Telsera\mods\[NoDelete] User-Made Racemenu Presets (SEE README)\SKSE\Plugins\CharGen\Presets\X
+Example: Telsera\mods\[NoDelete] Place Custom Character Presets Here (SEE README)\SKSE\Plugins\CharGen\Presets\X
 
 ![telsera-character-presets-folder](https://i.imgur.com/x1n5llZ.png)
 
@@ -178,6 +159,6 @@ When you make your presets in Racemenu they will be located in the Overwrite fol
 
 ![telsera-character-overwrite-folder](https://i.imgur.com/wSJ4MIQ.png)
 
-You can select Overwrite, right-click it, and then select "Open in Explorer" to see the presets directory (same location as above in the SKSE folder). Find the file(s) titled insertpresetnamehere.jslot, copy or cut the file, and paste into the [NoDelete] User-Made Racemenu Presets (SEE README)\SKSE\Plugins\CharGen\Presets\X folder. You have now saved your preset, and it will be safe from auto-deletion next time you update the list. The [NoDelete] portion tells Wabbajack to ignore said folder.
+You can select Overwrite, right-click it, and then select "Open in Explorer" to see the presets directory (same location as above in the SKSE folder). Find the file(s) titled insertpresetnamehere.jslot, copy or cut the file, and paste into the [NoDelete] Place Custom Character Presets Here (SEE README)\SKSE\Plugins\CharGen\Presets\X folder. You have now saved your preset, and it will be safe from auto-deletion next time you update the list. The [NoDelete] portion tells Wabbajack to ignore said folder.
 
 </details>
