@@ -202,7 +202,9 @@ In-game, pause, and head to the MCM for Simple Follower Extension AE. If you hav
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
-Did you press the Unlock button via MO2's interface after you launched Telsera? If so, simply exit out of the game, then relaunch. Next time you relaunch, **DO NOT PRESS THE UNLOCK BUTTON**! That completely borks the game! If you did NOT press the button, you may need to re-run the Wabbajack installer once again. Sometimes the installation process can go haywire. If you're STILL having issues, please reach out on Lost Outpost, Nexus, or the Issues tab here, and we'll see what we can do.
+Did you press the Unlock button via MO2's interface after you launched Telsera? If so, simply exit out of the game, then relaunch. Next time you relaunch, **DO NOT PRESS THE UNLOCK BUTTON**! That completely borks the game! If you did NOT press the button, you may need to re-run the Wabbajack installer once again. Sometimes the installation process can go haywire. 
+
+If you're STILL having issues, please reach out on Lost Outpost, Nexus, or the Issues tab here, and we'll see what we can do.
 
 </details>
 
@@ -211,7 +213,9 @@ Did you press the Unlock button via MO2's interface after you launched Telsera? 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
-On one hand, Skyrim is over 15 years old now... but on the other, some things are added by mods that CAN be fixed! If you notice something completely funky spunky, such as a giant tree blocking a doorway, a floating torch in the middle of the wilderness, etc. please be sure to open the console via <kbd>`</kbd> move your cursor over the object in question, left-click, then hit the PrintScreen button TWICE on your keyboard. If you don't want to use the console because immersion... if you could open your map of your character's location, then that would be great. Make a thread in the #Support forum in Lost Outpost, and I'll try to take a look-see when I have the time. 
+On one hand, Skyrim is over 15 years old now... but on the other, some things are added by mods that CAN be fixed! If you notice something completely funky spunky, such as a giant tree blocking a doorway, a floating torch in the middle of the wilderness, etc. please be sure to open the console via <kbd>`</kbd> move your cursor over the object in question, left-click, then hit the PrintScreen button TWICE on your keyboard. 
+
+If you don't want to use the console because immersion... if you could open your map of your character's location, then that would be great. Make a thread in the #Support forum in Lost Outpost, and I'll try to take a look-see when I have the time. 
 
 </details>
 
