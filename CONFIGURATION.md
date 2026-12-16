@@ -47,7 +47,7 @@
 
 - <kbd>F1</kbd> - Opens up additional mod customization menus.
 
-- <kbd>\</kbd> - Toggles entire HUD visibility.
+- <kbd>\\</kbd> - Toggles entire HUD visibility.
 
 - <kbd>K</kbd> - Opens up The New Gentlemen's genital selector. Please see [here later in the Gameplay Guide]() for more information.
 
