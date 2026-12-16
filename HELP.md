@@ -18,9 +18,9 @@
 
 If you need assistance, please hop on the Discord support forum channel, as support is primarily offered in [The Lost Outpost](https://discord.gg/WF66mMu). Please be sure to give this page a look-over to see if an issue you're having is already covered. I tried to break everything into sections, but I'm always looking for ways to improve/expand upon this page. Please let me know your feedback!
 
-## Frequently Asked Questions - FAQ
+# Frequently Asked Questions - FAQ
 
-### Wabbajack Installation Issues
+## Wabbajack Installation Issues
 
 **I'm unable to download files titled, "Curios" when running Wabbajack. What should I do?**
 
@@ -77,7 +77,7 @@ Sometimes, permission issues will arise between Nexus Staff and Nexus Mod Makers
 
 </details>
 
-### Rule 11 aka List Modification Wonderings
+## Rule 11 aka List Modification Wonderings
 
 **Can I add, remove, or update xyz mods after I finish installing the list? Wait, what IS Rule 11, and why is it so important?**
 
@@ -92,7 +92,7 @@ That's the thing with premade modlists, there isn't really any flexibility unles
 
 </details>
 
-### User Interface (UI) Issues
+## User Interface (UI) Issues
 
 **My entire UI has disappeared! I can't see my crosshair, my status bars, etc. please help!**
 
@@ -100,6 +100,24 @@ That's the thing with premade modlists, there isn't really any flexibility unles
   <summary>Spoiler warning - click here to expand.</summary>
 
 The [Configuration](https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#Hotkeys) section of the README mentions this, but worry not! You may have pressed the <kbd>\\</kbd> key. Press the button again to make the UI visible.
+
+</details>
+
+**What are the navigation controls for OStim Standalone?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+You can find them here in the <a href="https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#OStim-SA-Hotkeys">Configuration Section</a> of the README.
+
+</details>
+
+**Can I experience OStim Standalone scenes in 1st Person Point-of-View?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+No, not at this time. I've been looking at several mods that allow for this (Improved Camera, OGaze, etc.), but I haven't landed on something yet. Hopefully in the future this will change!
 
 </details>
 
@@ -121,7 +139,25 @@ Open the console via <kbd>'</kbd>. Type the following: <kbd>fov ##</kbd>. It wil
 
 </details>
 
-### Gameplay Mechanics
+**Is there support for ultrawide setups?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+No, I'm sorry. :( 
+
+</details>
+
+**Is there an extra step I need to do for using a controller?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+If you the pause the game after you've made your character, go under the System tab and click Settings. Be sure to tick the box for controller use. I personally don't have a controller, so I've never played Skyrim with one/have done any testing, so it'll be up to you to navigate the controller binds.
+
+</details>
+
+## Gameplay Mechanics
 
 **Can I play the vanilla opening intro scene in this pack?**
 
@@ -146,11 +182,20 @@ That's completely up to you! The default is set to Adept, however, it boils down
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
   
-Nope! That's an intended feature of <a href="https://www.nexusmods.com/skyrimspecialedition/mods/34549">Blade and Blunt - A Combat Overhaul</a>. I will not provide support for disabling this feature. Sorry in advance!
+Nope! That's an intended feature of <a href="https://www.nexusmods.com/skyrimspecialedition/mods/34549">Blade and Blunt - A Combat Overhaul</a>. I recommend checking out the modpage for further information on what changes it includes. I will not provide support for disabling this feature. Sorry in advance!
 
 </details>
 
-### Graphical Errors
+**How to I mark my follower as Essential so they don't accidentally die during combat?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+In-game, pause, and head to the MCM for Simple Follower Extension AE. If you have your follower currently following you (before death lol) then you should be able to click on their name in the configuration menu, and set their status from Protected to Essential.
+
+</details>
+
+## Graphical Errors
 
 **Why are NPCs missing their bodies? Missing textures? Bald? Chaos??**
 
@@ -170,30 +215,12 @@ On one hand, Skyrim is over 15 years old now... but on the other, some things ar
 
 </details>
 
-### What are the controls for OStim in Telsera?
+**My character's dick has texture mismatching! What can I do?**
 
-You can find them here in the <a href="https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#OStim-SA-Hotkeys">Configuration Section</a> of the readme.
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+  
+This can happen if you used the <kbd>K</kbd> keybind to customize your character's genitals, and you picked one of the "TRX Futanari" options while playing as either an Argonian or Khajiit character. At this time, there is no texture blending support for Beast Races. 
 
-### My Field Of View (FOV) is now super zoomed in after an OStim scene. How do I fix it?
+</details>
 
-Open the console via <kbd>'</kbd>. Type the following: <kbd>fov 90</kbd> and you will be set! press <kbd>'</kbd> again to close the console.
-
-### Help! My character's dick has texture mismatching! What do I do?
-
-This can happen if you used the keybind to customize your character's genitals, and you picked one of the "TRX Futanari" options. Unfortunately, as of Telsera's v1.2.0 release and forward, there is no mod to blend the texture setups for **Argonians** and **Khajiit** characters. I did my best to do custom blends for humans and elves, and the seams for those folks should be minimal.
-
-### Why is my stamina depleting as I jump, sneak, or swim?
-
-That would be caused by the combat mod <a href="https://www.nexusmods.com/skyrimspecialedition/mods/34549">Blade and Blunt</a>. This is a purposeful mechanic to increase the difficulty through resource management and planning. I'd recommend looking over Blade and Blunt's modpage for more information.
-
-### How to I mark my follower as Essential so they don't accidentally die during combat?
-
-In-game, pause, and head to the **MCM for Simple Follower Extension AE**. If you have your follower currently following you (before death lol) then you should be able to click on their name, and set their NPC status from None, to Protected, or to Essential.
-
-### Is there support for ultrawide setups?
-
-No, I'm sorry. :(
-
-### Is there a default config I need to set for using a controller?
-
-If you the pause the game after you've made your character, go under the System tab and click Settings. Be sure to tick the box for controller use. I personally don't have a controller, so I've never played Skyrim with one/have done any testing, so it'll be up to you to navigate the controller binds.
