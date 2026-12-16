@@ -1,9 +1,9 @@
-<img src="https://i.imgur.com/kW90Y5Y.png" target="_blank">
+<img src="https://github.com/Lost-Outpost/Telsera/blob/4ca343c4d01b8db7959029a5a267e667c10a945e/images/TELSERA%20NEW.webp" target="_blank">
 
 ---
 
 <p align="center">
-  <a href="https://www.nexusmods.com/skyrimspecialedition/mods/149944">Nexus Page</a> ·
+  <a href="https://www.nexusmods.com/skyrimspecialedition/mods/192134">Nexus Page</a> ·
   <a href="README.md">Installation</a> ·
   <a href="PAGEFILE.md">Pagefile Setup</a> ·
   <a href="GAMEPLAY.md">Gameplay Guide</a> ·
@@ -16,24 +16,83 @@
 
 # Help
 
-Feel free to hop on the Discord support forum channel, as support is primarily offered in [The Lost Outpost](https://discord.gg/WF66mMu).
-
-**NOTE** - Currently a work-in-progress. My plan is to revamp this entire page into sections (ie. UI, SFW Gameplay, NSFW Gameplay, common install errors, etc.). Please be patient with me in the meantime!
+If you need assistance, please hop on the Discord support forum channel, as support is primarily offered in [The Lost Outpost](https://discord.gg/WF66mMu). Please be sure to give this page a look-over to see if an issue you're having is already covered. I tried to break everything into sections, but I'm always looking for ways to improve/expand upon this page. Please let me know your feedback!
 
 ## Frequently Asked Questions - FAQ
 
-### I'm unable to download 'Curios' files when running Wabbajack. What should I do?
+### Wabbajack Installation Issues
 
-1. Navigate to your Steam Skyrim Data folder
-2. Within the data folder, delete the 2 curios files "ccbgssse037-curios.bsa" and "ccbgssse037-curios.esl"
-3. Launch Skyrim through Steam and click the Creations button on the main menu
-4. Find and download the Rare Curios CC files (will have an icon saying "Owned" on it)
-5. Exit the game
-6. Rerun the Wabbajack installer
+I'm unable to download files titled, **"Curios"** when running Wabbajack. What should I do?
 
-### Can I add or remove X, Y, Z mod after I install?
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
 
-That's up to you, but typically anything outside of enabling/disabling any of the Optional Mods falls under **Wabbajack Rule 11: you will void any help or support given if you run into issues.** 
+This error means you have the incorrect version of the Skyrim Creation, Rare Curios. There are two versions whose only different is the usage of capital vs lower case letters. Tiny change with a big impact! 
+
+1. Close out of Wabbajack
+2. Navigate to your Steam Skyrim Data folder
+3. Within the data folder, delete the 2 curios files "ccbgssse037-curios.bsa" and "ccbgssse037-curios.esl"
+4. Launch Skyrim SE through Steam, then click the Creations button on the main menu
+5. Find and download the Rare Curios CC files (will have an icon saying "Owned" on it)
+6. Exit the game
+7. Open up Wabbajack, then rerun the program over the same destination paths you used prior to closing out
+
+</details>
+
+I'm unable to download a file titled, **"Skyrim_Default.ini"** when running Wabbajack. What should I do?
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+This error refers to an incorrect language setup your installation of Skyrim SE has vs which language setup Telsera (or another modpack) uses. 
+
+1. Close out of Wabbajack
+2. Please refer to [this portion of the README](https://github.com/Lost-Outpost/Telsera#set-the-game-language-to-english) that was covered earlier.
+3. Open up Wabbajack, then rerun the program over the same destination paths you used prior to closing out
+
+</details>
+
+I have Nexus Premium, but Wabbajack is still asking me to manually download the mods one by one. Why is this happening?
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+This is an indicator that the connection between your Nexus account and Wabbajack has not been made.
+
+1. On the default screen Wabbajack opens up to, and take a look on the bottom left-hand portion of the UI. You will see a gear-shaped icon called Settings.
+2. Click the Settings icon, and you will notice a Nexus Mods Login button on the top left.
+3. Click the Nexus Mods Login button, and you will be redirected to a new tab in your browser.
+4. Sign in with your account that has Nexus Premium
+5. Select Authorize, then you should be set!
+6. If it's still not registering your Premium status, you may need to close out of Wabbajack, then reopen it again.
+
+</details>
+
+I am unable to download a mod titled "xyz" because it under moderation review. Can I bypass this error? What can I do?
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+Sometimes, permission issues will arise between Nexus Staff and Nexus Mod Makers which will result in a mod being placed under review. You will not be able to download the mod while it is in this state. There is no bypass. Unfortunately issues as such are out of my control, so you will need to wait until I get a chance to release an update to Telsera without that mod included. I will provide an announcement on Lost Outpost's Discord server once I have made an update. Please be patient with me!
+
+</details>
+
+### Rule 11 aka List Modification Wonderings
+
+Can I add, remove, or update xyz mods after I finish installing the list? Wait, what IS Rule 11? Why is it so important?
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+Rule 11 is a term referring to when modlist users decide to alter the list they downloaded in one way or another. This can involve but is not limited to; disabling mods outside of the "Optional Mods" category, adding mods downloaded off of Nexus that are not included in the list by default, and/or updating outdated mods in said modlist to the most recent version. You will void any troubleshooting help if you decide to modify the list.
+
+"But that's so rigid! Where's the flexibility?"
+
+That's the thing with premade modlists, there isn't really any flexibility unless there's an "Optional Mods" section already provided. If I did troubleshooting support to everyone who modified the list in some shape or form, it'd be a never ending rabbit hole. Now is it absolutely forbidden? No, of course not! That's why in Lost Outpost, there's a dedicated forum for Rule 11 discussions, questions, advice, etc. called **#Modifications.** Community members may offer assistance to your inquiries, but please remember, there is no guarantee or official support from me. 
+
+</details>
+
+###
 
 ### Why are NPCs missing their bodies? Missing textures? Chaos??
 
