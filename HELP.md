@@ -88,11 +88,24 @@ Rule 11 is a term referring to when modlist users decide to alter the list they 
 
 "But that's so rigid! Where's the flexibility?"
 
-That's the thing with premade modlists, there isn't really any flexibility unless there's an "Optional Mods" section already provided. If I did troubleshooting support to everyone who modified the list in some shape or form, it'd be a never ending rabbit hole. Now is it absolutely forbidden? No, of course not! That's why in Lost Outpost, there's a dedicated forum for Rule 11 discussions, questions, advice, etc. called **#Modifications.** Community members may offer assistance to your inquiries, but please remember, there is no guarantee or official support from me. 
+That's the thing with premade modlists, there isn't really any flexibility unless there's an "Optional Mods" section already provided. If I did troubleshooting support to everyone who modified the list in some shape or form, it'd be a never ending rabbit hole. Now is it absolutely forbidden? No, of course not! That's why in Lost Outpost, there's a dedicated forum for Rule 11 discussions, questions, advice, etc. called #Modifications. Community members may offer assistance to your inquiries, but please remember, there is no guarantee or official support from me. 
 
 </details>
 
 ## User Interface (UI) Issues
+
+**Where can I find the screenshots I've taken?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+For screenshots WITHOUT the UI showing, the path is **TELSERA\Stock Game\Screenshots\xyz.png**. 
+For screenshots WITH the UI showing, the path is **TELSERA\Stock Game\xyz.png**.
+For screenshots taken via PhotoMode, the path is **TELSERA\overwrite\textures...xyz.png**.
+
+The reason there are two locations is Bottled Shaders only allows for non-UI pictures to be taken. A separate mod handles the UI screenshots, which places them in a different location. As for PhotoMode, those shots go to a separate folder as well.
+
+</details>
 
 **My entire UI has disappeared! I can't see my crosshair, my status bars, etc. please help!**
 
