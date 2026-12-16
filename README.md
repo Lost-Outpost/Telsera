@@ -206,23 +206,7 @@ The full download and installation process can take **a while** depending on you
 
 ### Problems with Wabbajack
 
-There are a lot of different scenarios where Wabbajack will produce an error. I recommend re-running Wabbajack before posting anything. **Wabbajack will continue where it left off so you lose no progress.** Seriously, simply retrying the Wabbajack download fixes most problems.
-
-**Unable to download "Curios":**
-
-Please see the steps [here in the FAQ](https://github.com/Lost-Outpost/Telsera/blob/main/HELP.md#im-getting-the-following-error-via-wabbajack-unable-to-download-curios-files-what-should-i-do).
-
-**Could not download x**:
-
-If a mod updates and the old files got deleted, it is impossible to download them. In this case, just wait until I update the Modlist. Some files are known to be problematic, it is likely those are the ones that failed. You can download them manually from their source and place the archives **AS IS** in the downloads folder.
-
-**x is not a whitelisted download**:
-
-This can happen when I update the modlist. Check if a new update is available and wait if there is none.
-
-**Wabbajack could not find my game folder**:
-
-Wabbajack will not work with a pirated version of the game. If you own the game on Steam, go back to the [Pre-Installation](#pre-installation) step.
+Please check the [Frequently Asked Questions](https://github.com/Lost-Outpost/Telsera/blob/main/HELP.md) section for more information.
 
 ### Pagefile in the prevention of memory crashes
 
@@ -240,7 +224,7 @@ This means that any additional mods you have installed on top of the mdlist will
 
 ## Issues
 
-If you find an issue, please provide details in the [Telsera Github](https://github.com/Lost-Outpost/telsera/issues) OR on [The Lost Outpost](https://discord.gg/WF66mMu) support forum (be sure to select Telsera as a tag!) to have discussions with other members. 
+If you find an issue, please provide details in the [The Lost Outpost](https://discord.gg/WF66mMu) support forum (be sure to select Telsera as a tag!). Just a head's up, I respond more quickly to inquiries provided on Discord compared to Github's Issues tab.
 
 ## Credits
 
