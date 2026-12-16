@@ -77,18 +77,31 @@ Sometimes, permission issues will arise between Nexus Staff and Nexus Mod Makers
 
 </details>
 
-## Rule 11 aka List Modification Wonderings
+## Crashes to Desktop (CTDs)
 
-**Can I add, remove, or update xyz mods after I finish installing the list? Wait, what IS Rule 11, and why is it so important?**
+**I finished installing Telsera, but when I went to launch the game, it immediately crashed! What gives?**
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
-Rule 11 is a term referring to when modlist users decide to alter the list they downloaded in one way or another. This can involve but is not limited to; disabling mods outside of the "Optional Mods" category, adding mods downloaded off of Nexus that are not included in the list by default, and/or updating outdated mods in said modlist to the most recent version. You will void any troubleshooting help if you decide to modify the list.
+Due to the nature of the Skyrim SE update of game version 1.7.104.0, a new .txt document has slithered in that causes this CTD. You will need to DELETE the file named ContentCatalog.txt located at **C:\Users\USERNAME\AppData\Local\Skyrim Special Edition\ContentCatalog.txt**. Once you've deleted this file, you should be good to go.
 
-"But that's so rigid! Where's the flexibility?"
+**IMPORTANT** - This is a hidden folder location, so you may need to unhide the AppData folder in order to access it. For windows, click the 3 lil dots in Windows Explorer, and press Options.
 
-That's the thing with premade modlists, there isn't really any flexibility unless there's an "Optional Mods" section already provided. If I did troubleshooting support to everyone who modified the list in some shape or form, it'd be a never ending rabbit hole. Now is it absolutely forbidden? No, of course not! That's why in Lost Outpost, there's a dedicated forum for Rule 11 discussions, questions, advice, etc. called #Modifications. Community members may offer assistance to your inquiries, but please remember, there is no guarantee or official support from me. 
+![telsera-thanks-todd](https://i.imgur.com/3c6xaXu.png)
+
+Tick the Show Hidden files, folders, etc. button, and then hit apply.
+
+![telsera-thanks-toddd](https://i.imgur.com/VpQFBal.png)
+
+</details>
+
+**While I was playing, my game crashed! Help?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+If you are able to REPLICATE the crash MULTIPLE TIMES, then please make a post in the Support forum via Lost Outpost! Please provide the various crash logs if possible. You can find them located at **Documents\My Games\Skyrim Special Edition\SKSE\crash_xyz_.log** Once you've found the location, please upload the logs directly to the Support forum. If the crash happened ONCE, but you're able to continue without crashing again once relaunching, then it may have been a one-off.
 
 </details>
 
@@ -252,3 +265,17 @@ This can happen if you used the <kbd>K</kbd> keybind to customize your character
 
 </details>
 
+## Rule 11 aka List Modification Wonderings
+
+**Can I add, remove, or update xyz mods after I finish installing the list? Wait, what IS Rule 11, and why is it so important?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+Rule 11 is a term referring to when modlist users decide to alter the list they downloaded in one way or another. This can involve but is not limited to; disabling mods outside of the "Optional Mods" category, adding mods downloaded off of Nexus that are not included in the list by default, and/or updating outdated mods in said modlist to the most recent version. You will void any troubleshooting help if you decide to modify the list.
+
+"But that's so rigid! Where's the flexibility?"
+
+That's the thing with premade modlists, there isn't really any flexibility unless there's an "Optional Mods" section already provided. If I did troubleshooting support to everyone who modified the list in some shape or form, it'd be a never ending rabbit hole. Now is it absolutely forbidden? No, of course not! That's why in Lost Outpost, there's a dedicated forum for Rule 11 discussions, questions, advice, etc. called #Modifications. Community members may offer assistance to your inquiries, but please remember, there is no guarantee or official support from me. 
+
+</details>
