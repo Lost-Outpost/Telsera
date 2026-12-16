@@ -195,6 +195,17 @@ In-game, pause, and head to the MCM for Simple Follower Extension AE. If you hav
 
 </details>
 
+**What does the arrow symbol mean that appears when I get near railings, walls, cliffs, etc.?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+![telsera-jump-up](https://i.imgur.com/Cf6IMSl.png)
+
+This is the climb up indicator symbol! Double press <kbd>Spacebar</kbd> (jump keybind) to either climb up or vault over the object in question.
+
+</details>
+
 ## Graphical Errors
 
 **Why are NPCs missing their bodies? Missing textures? Bald? Chaos??**
