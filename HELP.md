@@ -285,6 +285,6 @@ That's the thing with premade modlists, there isn't really any flexibility unles
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
   
-I included both Racemenu Morph plugins for CBBE 3BA and HIMBO, so instead of downloading another preset, I recommend using the respective morph categories available in Racemenu. They will only apply to your player character, rather than NPCs. Otherwise, I mean... you can... but be sure to read the question directly above this one for more information.
+I included both Racemenu Morph plugins for CBBE 3BA and HIMBO, so instead of downloading another preset, I recommend using the respective morph categories available in Racemenu during character creation. They will only apply to your player character, rather than NPCs. Otherwise, I mean... you can... but be sure to read the question directly above this one for more information.
 
 </details>
