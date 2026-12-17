@@ -279,3 +279,12 @@ Rule 11 is a term referring to when modlist users decide to alter the list they 
 That's the thing with premade modlists, there isn't really any flexibility unless there's an "Optional Mods" section already provided. If I did troubleshooting support to everyone who modified the list in some shape or form, it'd be a never ending rabbit hole. Now is it absolutely forbidden? No, of course not! That's why in Lost Outpost, there's a dedicated forum for Rule 11 discussions, questions, advice, etc. called #Modifications. Community members may offer assistance to your inquiries, but please remember, there is no guarantee or official support from me. 
 
 </details>
+
+**Can I install a different BodySlide preset to use?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+  
+I included both Racemenu Morph plugins for CBBE 3BA and HIMBO, so instead of downloading another preset, I recommend using the respective morph categories available in Racemenu. They will only apply to your player character, rather than NPCs. Otherwise, I mean... you can... but be sure to read the question directly above this one for more information.
+
+</details>
