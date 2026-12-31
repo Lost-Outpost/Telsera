@@ -112,11 +112,12 @@ If you are able to REPLICATE the crash MULTIPLE TIMES, then please make a post i
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
-For screenshots WITHOUT the UI showing, the path is **TELSERA\Stock Game\Screenshots\xyz.png**. 
-For screenshots WITH the UI showing, the path is **TELSERA\Stock Game\xyz.png**.
+For regular screenshots taken via PRINT SCREEN, the path is **TELSERA\Stock Game\Screenshots\xyz.png**. 
 For screenshots taken via PhotoMode, the path is **TELSERA\overwrite\textures...xyz.png**.
 
-The reason there are two locations is Bottled Shaders only allows for non-UI pictures to be taken. A separate mod handles the UI screenshots, which places them in a different location. As for PhotoMode, those shots go to a separate folder as well.
+In order to take screenshots WITH user interface elements, such as dialogue or the console showing, you will need to press F12. To edit the path of where your screenshots are taken via F12, go into Steam > Steam Settings > In-Game > scroll down to the Screenshots section > Save an external copy of my screenshots > then set your custom directory.
+
+![telsera-eggs-todd](https://i.imgur.com/0y1FFyK.png)
 
 </details>
 
@@ -143,7 +144,7 @@ You can find them here in the <a href="https://github.com/Lost-Outpost/Telsera/b
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
-No, not at this time. I've been looking at several mods that allow for this (Improved Camera, OGaze, etc.), but I haven't landed on something yet. Hopefully in the future this will change!
+Yes! Please see the <a href="https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#OStim-SA-Hotkeys">Configuration Section</a> of the README.
 
 </details>
 
