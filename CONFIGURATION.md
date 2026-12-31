@@ -18,6 +18,7 @@
 
 - [Hotkeys](#Hotkeys)
 - [OStim SA Hotkeys](#OStim-SA-Hotkeys)
+- [Ostim SA First Person POV Hotkeys](#OStim-SA-First-Person-POV-Hotkeys)
 - [Bottled Shaders Settings](#Bottled-Shaders-Settings)
 - [Smaller OStim Navigation Menu](#Smaller-OStim-Navigation-Menu)
 - [High Poly Head Setup](#High-Poly-Head-Setup)
@@ -89,6 +90,16 @@ Once you find the entry titled OStim Standalone, click the Controls tab on the l
 The keybinds in the images above are different than OStim SA's default setup, just a heads up. I changed mine, and I realize everyone has their preference when it comes to keybinds, so feel free to change them to whatever is easiest for you. 
 
 </details>
+
+## OStim SA First Person POV Hotkeys
+
+Here are the primary notes:
+
+<kbd>V</kbd> - Swaps from third to first person point of view during an OStim scene.
+
+<kbd>Shift + V</kbd> - Allows you to select who within an OStim scene's eyes you'd like to look out from in first person point of view.
+
+Want to change the default keybinds? Press F1 while in-game, and find the OStim POV section in the dropdown menus.
 
 ## Bottled Shaders Settings
 
