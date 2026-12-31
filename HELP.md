@@ -144,7 +144,7 @@ You can find them here in the <a href="https://github.com/Lost-Outpost/Telsera/b
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
 
-Yes! Please see the <a href="https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#OStim-SA-Hotkeys">Configuration Section</a> of the README.
+Yes! Please see the <a href="https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#OStim-SA-First-Person-POV-Hotkeys">Configuration Section</a> of the README.
 
 </details>
 
