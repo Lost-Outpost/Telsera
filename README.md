@@ -25,6 +25,7 @@
   - [Pre-Install](#pre-install)
     - [Installing Microsoft Visual C++ Redistributable Package](#installing-microsoft-visual-c-redistributable-package)
     - [Installing NET 10](#installing-net-10)
+    - [Deleting ContentCatalog](#deleting-contentcatalog)
     - [Steam Library](#steam-library)
     - [Set the Game language to English](#set-the-game-language-to-english)
     - [Clean Skyrim](#clean-skyrim)
@@ -112,6 +113,25 @@ This package is required for Mod Organizer 2 (MO2) and you can download it from 
 ### Installing NET 10
 
 You will also need this program in order to run Telsera. You can download **.NET v10.0+** from Microsoft from [here](https://dotnet.microsoft.com/en-us/download). You may need to do a system restart to ensure the programs can take effect.
+
+### Deleting ContentCatalog
+
+Due to the nature of the Skyrim SE update of game version 1.7.104.0, a new .txt document has slithered in that causes issues! You will need to DELETE the file named ContentCatalog.txt located at **C:\Users\USERNAME\AppData\Local\Skyrim Special Edition\ContentCatalog.txt**. Once you've deleted this file, you should be good to go. Why is this important? If you try to start Telsera without deleting the file, you will immediately crash to desktop.
+
+**IMPORTANT** - This is a hidden folder location, so you may need to unhide the AppData folder in order to access it. Steps on how to do so can be found below.
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+For windows, click the 3 lil dots in Windows Explorer, and press Options.
+
+![telsera-thanks-todd](https://i.imgur.com/3c6xaXu.png)
+
+Tick the Show Hidden files, folders, etc. button, and then hit apply.
+
+![telsera-thanks-toddd](https://i.imgur.com/VpQFBal.png)
+
+</details>
 
 ### Steam Library
 
