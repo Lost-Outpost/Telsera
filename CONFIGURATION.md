@@ -109,6 +109,44 @@ If you'd like to make adjustments to the shader system Telsera uses, the keybind
 
 <kbd>Shift + Enter</kbd> - Opens up the menu for Bottled Shaders' Effects 11. 
 
+If you **DO** have the <kbd>End</kbd> key on your keyboard, then a tutorial for how to change this can be found below. 
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+While in-game, press <kbd>End</kbd>. Head up to the top left of the pop-up menu, then press the **General** box. Once on the General page, select the **Keybindings** tab. Select the button of the feature you'd like to change, so Toggle Key: <kbd>End</kbd> for this example, then press your preferred keybind. Be sure to **SAVE YOUR SETTINGS** (top-most area on the UI toward the right), then you're done!
+
+![telsera-bs-keybind-yes](https://i.imgur.com/s9bGwLL.png)
+
+</details>
+
+If you **DO NOT** have the <kbd>End</kbd> key on your keyboard, then a tutorial for how to change this can be found below. 
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+While looking at MO2 on the left side, expand the **PATCHES & OUTPUTS** separator toward the very bottom of the separator list. The mod we're looking for within this separator is called **TELSERA - Configs**. 
+
+![telsera-bs-keybind-no](https://i.imgur.com/TJiB4iP.png)
+
+Double-click the mod titled **TELSERA - Configs**. Navigate to the **Filetree tab** at the top right of the pop-up window. You will see a series of folders you can expand. Click the dropdown arrows for **SKSE > Plugins > CommunityShaders**, and a file titled **SettingsUser.json** will be present. Right-click SettingsUser.json, and select **Open in Explorer**.
+
+![telsera-bs-keybind-noo](https://i.imgur.com/pgjPjdg.png)
+
+Windows explorer will pop-up with the location of SettingsUser.json. Double-click SettingsUser.json to open it. It should open with **Windows Notepad** by default (if you have Notepad++, that's great, too! For the sake of example we'll be using Windows Notepad). Once the file opens in Windows Notepad, scroll down to about 2/3rds down, and you will see a section with the text, **"EffectToggleKey": 106,**. That's the portion we want to change!
+
+![telsera-bs-keybind-nooo](https://i.imgur.com/19ZbSnB.png)
+
+For the sake of example, we're going to change the key to <kbd>Del</kbd>, also known as the **Delete key**. Going off of [Microsoft's Keys Enum List](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?view=windowsdesktop-10.0), they key translation is **46**. In Notepad, **change the number 106 to 46**, so the sequence now says **"EffectToggleKey": 46,** (see image below). Hit **save under the file button at the top**, then you're done!
+
+![telsera-bs-keybind-noooo](https://i.imgur.com/dE5xCh2.png)
+
+Next time you go in-game, press <kbd>Del</kbd> to bring up the UI for Bottled Shaders. If you'd like to change the keybind in-game now, see [this part of the CONIGURATION section](x) for further instructions.
+
+![telsera-bs-keybind-nooooo](x)
+
+</details>
+
 ## Smaller OStim Navigation Menu
 
 If you find that while in-game the menu screen for OStim's navigation pane is too big for your liking, don't worry, you're in luck! The information under the spoiler below will help.
@@ -128,7 +166,7 @@ Now we're going to navigate to the paste location. Head to the following: C:\Use
 
 ![telsera-smaller-ostim-menu-paste](https://i.imgur.com/b4T2ln4.png)
 
-... and you're done! Next time you go in-game, the menu will be slightly smaller to accomendate viewing better.
+... and you're done! Next time you go in-game, the menu will be slightly smaller to accommodate viewing better.
 
 </details>
 
