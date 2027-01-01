@@ -133,11 +133,11 @@ Double-click the mod titled **TELSERA - Configs**. Navigate to the **Filetree ta
 
 ![telsera-bs-keybind-noo](https://i.imgur.com/pgjPjdg.png)
 
-Windows explorer will pop-up with the location of SettingsUser.json. Double-click SettingsUser.json to open it. It should open with **Windows Notepad** by default (if you have Notepad++, that's great, too! For the sake of example we'll be using Windows Notepad). Once the file opens in Windows Notepad, scroll down to about halfway, and you will see a section with the text, **"ToggleKey": 35,**. That's the portion we want to change!
+Windows explorer will pop-up with the location of SettingsUser.json. **Double-click SettingsUser.json to open it**. It should open with **Windows Notepad** by default (if you have Notepad++ then that's great, too! For the sake of example we'll be using Windows Notepad). Once the file opens in Windows Notepad, scroll down to about halfway, and you will see a section with the text, **"ToggleKey": 35,**. That's the portion we want to change!
 
 ![telsera-bs-keybind-nooo](https://i.imgur.com/mAVYZq6.png)
 
-For the sake of example, we're going to change the key to <kbd>Del</kbd>, also known as the **Delete key**. Going off of [Microsoft's Keys Enum List](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?view=windowsdesktop-10.0), they key translation is **46**. In Notepad, **change the number 35 to 46**, so the sequence now says **"ToggleKey": 46,** (see image below). Hit **save under the file button at the top**, then you're done!
+For the sake of example, we're going to change the key to <kbd>Del</kbd>, also known as the **Delete key**. Going off of [Microsoft's Keys Enum List](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.keys?view=windowsdesktop-10.0), that key's translation number is **46**. In Notepad, **change the number 35 to 46**, so the line now says **"ToggleKey": 46,**. Hit **save under the file button at the top**, then you're done!
 
 ![telsera-bs-keybind-noooo](https://i.imgur.com/kzDHC7K.png)
 
