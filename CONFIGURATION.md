@@ -109,7 +109,7 @@ If you'd like to make adjustments to the shader system Telsera uses, the keybind
 
 <kbd>Shift + Enter</kbd> - Opens up the menu for Bottled Shaders' Effects 11. 
 
-If you **DO** have the <kbd>End</kbd> key on your keyboard, then a tutorial for how to change this can be found below. 
+### If you DO have the <kbd>End</kbd> key on your keyboard, then a tutorial for how to change this can be found below. 
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
@@ -120,7 +120,7 @@ While in-game, press <kbd>End</kbd>. Head up to the top left of the pop-up menu,
 
 </details>
 
-If you **DO NOT** have the <kbd>End</kbd> key on your keyboard, then a tutorial for how to change this can be found below. 
+### If you DO NOT have the <kbd>End</kbd> key on your keyboard, then a tutorial for how to change this can be found below. 
 
 <details>
   <summary>Spoiler warning - click here to expand.</summary>
