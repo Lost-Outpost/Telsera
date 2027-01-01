@@ -166,6 +166,15 @@ Open the console via <kbd>'</kbd>. Type the following: <kbd>fov ##</kbd>. It wil
 
 </details>
 
+**I would like to change the keybind to open the menu for Bottled Shaders. How can I do this?**
+
+<details>
+  <summary>Spoiler warning - click here to expand.</summary>
+
+The [Configuration](https://github.com/Lost-Outpost/Telsera/blob/main/CONFIGURATION.md#Bottled-Shaders-Settings) section of the README mentions this in the Bottled Shaders section! I included images there for reference. They cover both instances of if you DO or DO NOT have the <kbd>End</kbd> key on your keyboard.
+
+</details>
+
 **Is there support for ultrawide setups?**
 
 <details>
