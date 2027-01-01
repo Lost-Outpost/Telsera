@@ -59,6 +59,8 @@ Telsera uses versioning which follows the template below:
 
 - Belt-Worn Vanilla and CC Mask Additions
 - DrJacopo's - 3D Deathbell
+- Added Revamped Assets Skyrim
+- Added RUSTIC ALCHEMY and ENCHANTING TABLES
 - Emissive Enchantment Table
 - High Poly Gleamblossoms
 - POV - OStim Real First Person
